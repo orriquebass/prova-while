@@ -1,0 +1,19 @@
+import random
+
+print('Olá, seja bem vindo ao jogo de adivinhar. Neste jogo você terá que adivinhar um número entre 1 e 10, você terá três chances, boa sorte')
+
+numero_aletorio = random.randint(1,10)
+tentativa = 0
+max_tentativa = 3
+
+
+while tentativa < max_tentativa:
+    palpite = int(input(f'Digite seu palpite (tentativa {tentativa +1}): '))
+    tentativa += 1
+    if palpite == numero_aletorio:
+        print('Você acertou, meus parabéns!')
+        break
+    elif palpite != numero_aletorio:
+        print('Número errado!')
+else:
+    print('Você errou, o número correto era: ', numero_aletorio)
